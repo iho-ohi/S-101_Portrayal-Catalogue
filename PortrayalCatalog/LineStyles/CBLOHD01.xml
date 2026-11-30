@@ -2,7 +2,7 @@
 
 <?S100lineage source="S52Preslib4.0" format="S100Ed2" version="0.1" creationDate="2015-03-13"?>
 <?S100Meta name="CBLOHD01" exposition="submarine cable"?>
-<ls:lineStyle xmlns:ls="http://www.iho.int/S100LineStyle/5.2" offset="0">
+<ls:lineStyle xmlns:ls="http://www.iho.int/S100LineStyle/5.2">
    <intervalLength>21.6</intervalLength>
    <pen width="1.28">
       <color>CHGRD</color>
@@ -23,31 +23,3 @@
       <position>7.45</position>
    </symbol>
 </ls:lineStyle>
-
-
-<!-- <?xml version="1.0" encoding="utf-8"?>
-
-<?S100lineage source="S52Preslib4.0" format="S100Ed2" version="0.1" creationDate="2026-06-17"?>
-<?S100Meta name="CBLOHD01" exposition="cable overhead"?>
-<lineStyle xmlns="http://www.iho.int/S100LineStyle/5.2" offset="0">
-  <pen width="1.28">
-    <color>CHGRD</color>
-  </pen>
-  <intervalLength>21.6</intervalLength>
-  <dash>
-    <start>0</start>
-    <length>3.6</length>
-  </dash>
-  <dash>
-    <start>10.8</start>
-    <length>3.6</length>
-  </dash>
-  <dash>
-    <start>16.2</start>
-    <length>3.6</length>
-  </dash>
-  <symbol reference="EMCBLSU1">
-    <position>7.45</position>
-  </symbol>
-</lineStyle>
- -->

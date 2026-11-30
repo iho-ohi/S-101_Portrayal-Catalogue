@@ -4,10 +4,10 @@
 <?S100Meta name="CBLARE52" exposition="boundary of a submarine cable area"?>
 
 <ls:lineStyle xmlns:ls="http://www.iho.int/S100LineStyle/5.2" offset="0">
+  <intervalLength>30.3</intervalLength>
   <pen width="0.32">
     <color>CHMGD</color>
   </pen>
-  <intervalLength>30.3</intervalLength>
   <dash>
     <start>0</start>
     <length>6</length>
