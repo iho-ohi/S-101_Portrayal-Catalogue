@@ -1,5 +1,7 @@
 --
 -- #306, #312
+
+-- GH Issue #540 - removed the magenta circle symbol and allow the corresponding SpanFixed / SpanOpening to provide the more specific symbols.
 --
 -- Bridge main entry point.
 function Bridge(feature, featurePortrayal, contextParameters)
@@ -14,32 +16,32 @@ function Bridge(feature, featurePortrayal, contextParameters)
 	-- if over navigable water: "opening bridge" is mandatory
 	-- If "opening bridge" = True: category of opening bridge
 	if feature.PrimitiveType == PrimitiveType.Curve then
-		if feature.openingBridge == true then
+		-- if feature.openingBridge == true then
+		-- 	featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
+		-- 	featurePortrayal:AddInstructions('LineInstruction:_simple_')
+		-- 	featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
+		-- else
 			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
 			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-			featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
-		else
-			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
-			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-		end
+		--end
 	elseif feature.PrimitiveType == PrimitiveType.Surface and contextParameters.PlainBoundaries then
-		if feature.openingBridge == true then
+		-- if feature.openingBridge == true then
+		-- 	featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
+		-- 	featurePortrayal:AddInstructions('LineInstruction:_simple_')
+		-- 	featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
+		-- else
 			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
 			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-			featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
-		else
-			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
-			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-		end
+		--end
 	elseif feature.PrimitiveType == PrimitiveType.Surface then
-		if feature.openingBridge == true then
+		-- if feature.openingBridge == true then
+		-- 	featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
+		-- 	featurePortrayal:AddInstructions('LineInstruction:_simple_')
+		-- 	featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
+		-- else
 			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
 			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-			featurePortrayal:AddInstructions('PointInstruction:BRIDGE01')
-		else
-			featurePortrayal:SimpleLineStyle('solid',1.6,'CHGRD')
-			featurePortrayal:AddInstructions('LineInstruction:_simple_')
-		end		
+		--end		
 	elseif feature.PrimitiveType == PrimitiveType.None then
 		viewingGroup = 12210
 		if contextParameters.RadarOverlay then
